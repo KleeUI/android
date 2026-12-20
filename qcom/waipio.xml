@@ -11,7 +11,6 @@
   <project remote="klee" name="android_frameworks_base" path="frameworks/base" revision="a1f7f8d5b2bb2b0c1d3f3ab5bd7a7798d8df1be6" upstream="refs/heads/Klee-1.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" clone-depth="1" />
   <extend-project name="android_frameworks_av" path="frameworks/av" revision="b82caf886a2d379ee4a2e9b225c4d38db7172124" upstream="refs/heads/Klee-1.0" />
   <extend-project name="android_packages_apps_Settings" path="packages/apps/Settings" revision="d422dabb4cbd59e92f09dca9c989598abcda0f17" upstream="refs/heads/Klee-1.0" />
-  <project remote="klee" name="android_packages_apps_KleeCamera" path="packages/apps/KleeCamera" revision="5f57ed8b230dfb0f02ecf85d5a9f732d05358eeb" upstream="refs/heads/Klee-1.0" />
   <project remote="klee" name="android_packages_apps_KleePhone" path="packages/apps/KleePhone" revision="88678fad4447a39839b37c8406753eb559e55c1f" upstream="refs/heads/Klee-1.0" />
   <project remote="klee" name="android_device_xiaomi_cupid" path="device/xiaomi/cupid" revision="69e91c746f75ef4133959959ae98cb9c7fb2022c" upstream="refs/heads/Klee-1.0">
     <!-- Cupid owns the complete source DTS input. Link it into the inline

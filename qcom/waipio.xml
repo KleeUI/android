@@ -6,13 +6,13 @@
   <remote fetch="https://git.codelinaro.org/clo/le" name="clo-le" />
   <remove-project name="platform/system/core" path="system/core" />
   <project remote="klee" name="android_system_core" path="system/core" revision="d60f6c92147581460a29ba9407337fd4c23d6dc3" upstream="refs/heads/Klee-1.0" groups="pdk" clone-depth="1" />
-  <extend-project name="android_vendor_klee" path="vendor/klee" revision="741ef95c8cbebd11481c6a8d30e4447019876203" upstream="refs/heads/Klee-1.0" />
+  <extend-project name="android_vendor_klee" path="vendor/klee" revision="71d9bb63b7888316c268c95c2a2dbf9cc0c4739b" upstream="refs/heads/Klee-1.0" />
   <remove-project name="platform/frameworks/base" path="frameworks/base" />
-  <project remote="klee" name="android_frameworks_base" path="frameworks/base" revision="a1f7f8d5b2bb2b0c1d3f3ab5bd7a7798d8df1be6" upstream="refs/heads/Klee-1.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" clone-depth="1" />
+  <project remote="klee" name="android_frameworks_base" path="frameworks/base" revision="a209dd1de3657e89e86961dc934bbf7d94071503" upstream="refs/heads/Klee-1.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" clone-depth="1" />
   <extend-project name="android_frameworks_av" path="frameworks/av" revision="b82caf886a2d379ee4a2e9b225c4d38db7172124" upstream="refs/heads/Klee-1.0" />
-  <extend-project name="android_packages_apps_Settings" path="packages/apps/Settings" revision="d422dabb4cbd59e92f09dca9c989598abcda0f17" upstream="refs/heads/Klee-1.0" />
-  <project remote="klee" name="android_packages_apps_KleePhone" path="packages/apps/KleePhone" revision="88678fad4447a39839b37c8406753eb559e55c1f" upstream="refs/heads/Klee-1.0" />
-  <project remote="klee" name="android_device_xiaomi_cupid" path="device/xiaomi/cupid" revision="69e91c746f75ef4133959959ae98cb9c7fb2022c" upstream="refs/heads/Klee-1.0">
+  <extend-project name="android_packages_apps_Settings" path="packages/apps/Settings" revision="6daef9d3b85ad8e240b443c2a8ca465c2ba6c2bf" upstream="refs/heads/Klee-1.0" />
+  <project remote="klee" name="android_packages_apps_KleePhone" path="packages/apps/KleePhone" revision="8e7870e362a3f76aab354bbb9c8f828e16793325" upstream="refs/heads/Klee-1.0" />
+  <project remote="klee" name="android_device_xiaomi_cupid" path="device/xiaomi/cupid" revision="35cac9147dc7ee717da8916a2e57b68bbd7fdfd7" upstream="refs/heads/Klee-1.0">
     <!-- Cupid owns the complete source DTS input. Link it into the inline
          Waipio kernel instead of allowing a stock DTB/DTBO fallback. -->
     <linkfile src="kernel/dts" dest="kernel_platform/msm-kernel/arch/arm64/boot/dts/vendor" />
@@ -56,7 +56,7 @@
   <project remote="klee" name="android_vendor_qcom_opensource_display-core" path="vendor/qcom/opensource/display-core" revision="refs/heads/Klee-1.0">
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/display-core-product.mk" src="config/display-core-product.mk" />
   </project>
-  <project remote="klee" name="android_vendor_qcom_opensource_display-drivers" path="vendor/qcom/opensource/display-drivers" revision="d9017930fc9947ecbe2af0c7b1ca2cfced2868a8">
+  <project remote="klee" name="android_vendor_qcom_opensource_display-drivers" path="vendor/qcom/opensource/display-drivers" revision="735edbbceb3cf0dab47d1f86422e5a1219fdf37f">
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/display_driver_product.mk" src="display_driver_product.mk" />
     <linkfile dest="vendor/qcom/defs/board-defs/vendor/display_driver_board.mk" src="display_driver_board.mk" />
   </project>
@@ -74,7 +74,7 @@
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/synx_kernel_product.mk" src="synx_kernel_product.mk" />
     <linkfile dest="vendor/qcom/defs/board-defs/vendor/synx_kernel_board.mk" src="synx_kernel_board.mk" />
   </project>
-  <project remote="klee" name="android_vendor_qcom_opensource_touch-drivers" path="vendor/qcom/opensource/touch-drivers" revision="5fcfdb2af42e944506c54d910958d4adedae0e44" upstream="refs/heads/Klee-1.0" clone-depth="1">
+  <project remote="klee" name="android_vendor_qcom_opensource_touch-drivers" path="vendor/qcom/opensource/touch-drivers" revision="de46478dbce00a109a63c4e60d120ceeaf9fe9c2" upstream="refs/heads/Klee-1.0" clone-depth="1">
     <linkfile dest="vendor/qcom/defs/board-defs/vendor/touch_driver_board.mk" src="touch_driver_board.mk" />
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/touch_driver_product.mk" src="touch_driver_product.mk" />
   </project>

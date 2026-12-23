@@ -8,6 +8,8 @@ reviewable commits.
 **中文使用与自行编译：** [Xiaomi 12 / Cupid 完整指南](https://github.com/KleeUI/android_device_xiaomi_cupid/blob/Klee-1.0/docs/BUILDING.zh-CN.md)
 （Linux 环境、专有输入、整包构建、产物、设备检查和常见问题）。
 
+[返回动效与侧边小窗](docs/motion.zh-CN.md) 介绍手势、文件入口、窗口管理及主机回归测试。
+
 [Optional Google core extraction](docs/google-core.md) describes how to
 prepare a private overlay from a separately supplied archive. The default
 build does not bundle proprietary Google services.

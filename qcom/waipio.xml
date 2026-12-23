@@ -8,9 +8,10 @@
   <project remote="klee" name="android_system_core" path="system/core" revision="d60f6c92147581460a29ba9407337fd4c23d6dc3" upstream="refs/heads/Klee-1.0" groups="pdk" clone-depth="1" />
   <extend-project name="android_vendor_klee" path="vendor/klee" revision="71d9bb63b7888316c268c95c2a2dbf9cc0c4739b" upstream="refs/heads/Klee-1.0" />
   <remove-project name="platform/frameworks/base" path="frameworks/base" />
-  <project remote="klee" name="android_frameworks_base" path="frameworks/base" revision="7cb17efeaaecd482646a551fef661862bc67c4bf" upstream="refs/heads/Klee-1.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" clone-depth="1" />
+  <project remote="klee" name="android_frameworks_base" path="frameworks/base" revision="abb2708fc9f0e5333ddd912947e7fc30f115c615" upstream="refs/heads/Klee-1.0" groups="pdk-cw-fs,pdk-fs,sysui-studio" clone-depth="1" />
   <extend-project name="android_frameworks_av" path="frameworks/av" revision="b82caf886a2d379ee4a2e9b225c4d38db7172124" upstream="refs/heads/Klee-1.0" />
-  <extend-project name="android_packages_apps_Settings" path="packages/apps/Settings" revision="6daef9d3b85ad8e240b443c2a8ca465c2ba6c2bf" upstream="refs/heads/Klee-1.0" />
+  <extend-project name="android_packages_apps_Settings" path="packages/apps/Settings" revision="87f4c4b371de9c823b79dada666bba004cf78d52" upstream="refs/heads/Klee-1.0" />
+  <extend-project name="android_packages_apps_Launcher3" path="packages/apps/Launcher3" revision="443d45e5c19334c5a519566c88a71c6ea1a8316c" upstream="refs/heads/Klee-1.0" />
   <project remote="klee" name="android_packages_apps_KleePhone" path="packages/apps/KleePhone" revision="8e7870e362a3f76aab354bbb9c8f828e16793325" upstream="refs/heads/Klee-1.0" />
   <project remote="klee" name="android_device_xiaomi_cupid" path="device/xiaomi/cupid" revision="35cac9147dc7ee717da8916a2e57b68bbd7fdfd7" upstream="refs/heads/Klee-1.0">
     <!-- Cupid owns the complete source DTS input. Link it into the inline
